@@ -1,8 +1,9 @@
 import axios from 'axios';
+import { API_BASE_URL } from './axiosInstance';
 
-// Create a base Axios instance pointing to the backend
+// Auth instance (no auth interceptor — used before login)
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api/auth',
+  baseURL: `${API_BASE_URL}/auth`,
   headers: {
     'Content-Type': 'application/json',
   },
