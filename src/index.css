@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+  /* MedSafe AI Dynamic Theme Variables */
+  --ms-primary: #5a4bda;
+  --ms-primary-hover: #4a3bc7;
+  --ms-bg: #f8fafc;
+  --ms-surface: #ffffff;
+  --ms-sidebar-bg: #1e1b4b;
+  --ms-sidebar-active: rgba(90, 75, 218, 0.9);
+  --ms-text: #1e293b;
+  --ms-text-muted: #64748b;
+  --ms-border: #e2e8f0;
+  --ms-font-family: 'Inter', sans-serif;
+  --ms-font-weight-normal: 500;
+}
+
+/* Dark Mode Class Overrides */
+body.dark-theme {
+  --ms-bg: #0f172a;
+  --ms-surface: #1e293b;
+  --ms-text: #f8fafc;
+  --ms-text-muted: #94a3b8;
+  --ms-border: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--ms-font-family);
+  font-weight: var(--ms-font-weight-normal);
+  background-color: var(--ms-bg);
+  color: var(--ms-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: var(--ms-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+/* =========================================
+   MEDSAFE AI STYLES 
+   ========================================= */
+
+/* Login Layout */
+.ms-login-layout {
+  display: flex;
+  justify-content: center;
+  gap: 8vw;
+  min-height: 100vh;
+  background-color: var(--ms-bg); 
+  color: var(--ms-text);
+}
+
+.ms-login-left {
+  flex: 0 1 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  background-color: transparent;
+  padding: 40px 0;
+}
+
+.ms-login-right {
+  flex: 0 1 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  padding: 40px 0;
+}
+
+.ms-login-card {
+  background: var(--ms-surface);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  padding: 24px 32px;
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid var(--ms-border);
+  color: var(--ms-text);
+}
+
+.ms-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.ms-input-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ms-text);
+}
+
+.ms-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ms-input-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--ms-text-muted);
+}
+
+.ms-input {
+  width: 100%;
+  padding: 10px 14px 10px 42px;
+  border: 1px solid var(--ms-border);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--ms-text);
+  background: var(--ms-surface);
+  outline: none;
+}
+.ms-input:focus {
+  border-color: var(--ms-primary);
+}
+
+.ms-btn {
+  background: var(--ms-primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.ms-btn:hover { opacity: 0.9; }
+
+.ms-btn-outline {
+  background: transparent;
+  color: var(--ms-text);
+  border: 1px solid var(--ms-border);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.ms-btn-outline:hover { background: rgba(90, 75, 218, 0.05); }
+
+/* Dashboard Layout */
+.ms-admin-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--ms-bg);
+  color: var(--ms-text);
+}
+
+.ms-sidebar {
+  width: 260px;
+  background: var(--ms-sidebar-bg);
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.ms-sidebar-light {
+  width: 260px;
+  background: var(--ms-surface);
+  color: var(--ms-text);
+  border-right: 1px solid var(--ms-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.ms-brand {
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ms-primary);
+}
+
+.ms-nav-menu {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ms-sidebar .ms-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+.ms-sidebar .ms-nav-item:hover { color: white; background: rgba(255, 255, 255, 0.08); }
+.ms-sidebar .ms-nav-item.active {
+  background: var(--ms-primary);
+  color: white;
+}
+
+.ms-sidebar-light .ms-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: var(--ms-text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+.ms-sidebar-light .ms-nav-item:hover { background: rgba(90, 75, 218, 0.08); color: var(--ms-primary); }
+.ms-sidebar-light .ms-nav-item.active {
+  background: rgba(90, 75, 218, 0.12);
+  color: var(--ms-primary);
+}
+
+.ms-sidebar-light .ms-nav-heading {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--ms-text-muted);
+  font-weight: 700;
+  padding: 16px 16px 8px 16px;
+  letter-spacing: 0.5px;
+}
+
+.ms-main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  background: var(--ms-bg);
+}
+
+.ms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.ms-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.ms-card {
+  background: var(--ms-surface);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+  border: 1px solid var(--ms-border);
+  color: var(--ms-text);
+}
+
+.ms-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ms-badge.success { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+.ms-badge.danger { background: rgba(239, 68, 68, 0.15); color: #ef4444; }
+.ms-badge.warning { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
